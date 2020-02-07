@@ -1,10 +1,12 @@
-Nobody can manage to handle all things by its own, right? Here you can find all of Recogners' contributors. From the main developer to additional implementations, they will be referred here.
+Nobody can manage to handle all things on its own, right? Here you can find all of Learnergy's contributors. From the leading developer to additional implementations, they will be referred here.
 
 ## Development
 
-People gotta get their hands in the dirty.
+Someone has to get its hands in the dirt.
 
-Gustavo de Rosa and Mateus Roder
+* Gustavo de Rosa
+
+* Mateus Roder
 
 ## Contributors
 
@@ -12,6 +14,6 @@ Learners? We will always need more and more. Why don't you come and help us in t
 
 ## Advisor
 
-An idea begins from somewhere. And we get inspired by that.
+An idea begins from somewhere. Furthermore, we get inspired by that.
 
-João Paulo Papa
+* João Paulo Papa
