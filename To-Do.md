@@ -1,5 +1,5 @@
 ## Models
- * Proper GPU usage
+ * DBN
 
 ## Visual
  * Plot metrics
