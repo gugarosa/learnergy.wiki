@@ -32,7 +32,7 @@ Now, invoke a simple command in order to train the model.
 mse, pl = model.fit(train, batch_size=128, epochs=5)
 ```
 
-Further, new reconstruction can be realized with another simple command.
+Further, new reconstructions can be realized with another simple command.
 
 ```
 # Reconstructing test set
