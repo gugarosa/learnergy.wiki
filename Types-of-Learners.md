@@ -7,3 +7,5 @@
 ## Gaussian Restricted Boltzmann Machines
 
 ## Restricted Boltzmann Machines
+
+## Sigmoid Restricted Boltzmann Machines
