@@ -11,9 +11,3 @@ Someone has to get its hands in the dirt.
 ## Contributors
 
 Learners? We will always need more and more. Why don't you come and help us in this task?
-
-## Advisor
-
-An idea begins from somewhere. Furthermore, we get inspired by that.
-
-* João Paulo Papa
