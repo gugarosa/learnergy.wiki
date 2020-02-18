@@ -18,7 +18,13 @@ Our code belongs to everyone. Thus, we strive to offer the most possible comment
  * unitary_scaling.py: Unitary scaling of an array.
 
 ## Models
- * 
+ * create_dbn.py: How-to create a DBN class;
+ * create_dropout_rbm.py: How-to create a DropoutRBM class;
+ * create_e_dropout_rbm.py: How-to create a EDropoutRBM class;
+ * create_gaussian_rbm.py: How-to create a GaussianRBM class;
+ * create_rbm.py: How-to create a RBM class;
+ * create_sigmoid_rbm.py: How-to create a SigmoidRBM class;
+ * create_variance_gaussian_rbm.py: How-to create a VarianceGaussianRBM class.
 
 ## Visual
  * create_weights_mosaic.py: Creates a weight mosaic from a model's weights;
