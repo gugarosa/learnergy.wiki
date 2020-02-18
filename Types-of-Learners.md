@@ -19,3 +19,5 @@ K. Cho, A. Ilin, T. Raiko. Improved learning of Gaussian-Bernoulli restricted Bo
 G. Hinton. A practical guide to training restricted Boltzmann machines. Neural networks: Tricks of the trade (2012).
 
 ## Sigmoid Restricted Boltzmann Machines
+
+G. Hinton. A practical guide to training restricted Boltzmann machines. Neural networks: Tricks of the trade (2012).
