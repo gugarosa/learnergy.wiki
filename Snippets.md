@@ -1,16 +1,25 @@
 Our code belongs to everyone. Thus, we strive to offer the most possible commented, documented, and exemplified code of all time. In Learnergy, we present code snippets in an attempt to fulfill everyone's needs.
 
 ## Applications
- * 
+ * dbn_training.py: Deep Belief Networks training;
+ * dropout_rbm_training.py: Dropout Restricted Boltzmann Machines training;
+ * e_dropout_rbm_training.py: Energy-based Dropout Restricted Boltzmann Machines training;
+ * gaussian_rbm_training.py: Gaussian Restricted Boltzmann Machines training;
+ * loading_pre_trained_model.py: Loads a pre-trained model and use it for reconstructing new data;
+ * rbm_training.py: Restricted Boltzmann Machines training;
+ * sigmoid_rbm_training.py: Sigmoid Restricted Boltzmann Machines training;
+ * variance_gaussian_rbm_training.py: Variance Gaussian Restricted Boltzmann Machines training.
 
 ## Core
- * 
+ * create_dataset.py: Dataset class creation;
+ * create_model.py: Model class creation.
 
 ## Math
- * 
+ * unitary_scaling.py: Unitary scaling of an array.
 
 ## Models
  * 
 
 ## Visual
- *
+ * create_weights_mosaic.py: Creates a weight mosaic from a model's weights;
+ * show_reconstructed_sample.py: Fits a model, reconstruct a new sample and shows the reconstructed sample.
