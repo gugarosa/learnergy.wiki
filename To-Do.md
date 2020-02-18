@@ -1,6 +1,3 @@
-## Models
- * DBN
-
 ## Visual
  * Plot metrics
 
