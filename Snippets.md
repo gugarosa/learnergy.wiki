@@ -28,4 +28,5 @@ Our code belongs to everyone. Thus, we strive to offer the most possible comment
 
 ## Visual
  * create_weights_mosaic.py: Creates a weight mosaic from a model's weights;
+ * plot_metrics.py: Plots the training metrics into pre-formatted graphics;
  * show_reconstructed_sample.py: Fits a model, reconstruct a new sample and shows the reconstructed sample.
