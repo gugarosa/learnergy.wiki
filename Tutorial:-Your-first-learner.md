@@ -39,7 +39,7 @@ Further, new reconstructions can be realized with another simple command.
 rec_mse, v = model.reconstruct(test, batch_size=10000)
 ```
 
-One can also save the model using PyTorch's saving function or even checking its learning history.
+One can also save the model using PyTorch's saving function or even check its learning history.
 
 ```
 # Saving model
