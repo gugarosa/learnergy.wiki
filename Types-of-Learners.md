@@ -2,6 +2,10 @@
 
 G. Hinton, S. Osindero, Y. Teh. A fast learning algorithm for deep belief nets. Neural computation (2006).
 
+## Discriminative Restricted Boltzmann Machines
+
+H. Larochelle and Y. Bengio. Classification using discriminative restricted Boltzmann machines. Proceedings of the 25th international conference on Machine learning (2008).
+
 ## Dropout Restricted Boltzmann Machines
 
 N. Srivastava, et al. Dropout: a simple way to prevent neural networks from overfitting. The journal of machine learning research (2014).
@@ -13,6 +17,10 @@ M. Roder, G. H. de Rosa, A. L. D. Rossi, J. P. Papa. Energy-based Dropout in Res
 ## Gaussian Restricted Boltzmann Machines
 
 K. Cho, A. Ilin, T. Raiko. Improved learning of Gaussian-Bernoulli restricted Boltzmann machines. International conference on artificial neural networks (2011).
+
+## Hybrid Discriminative Restricted Boltzmann Machines
+
+H. Larochelle and Y. Bengio. Classification using discriminative restricted Boltzmann machines. Proceedings of the 25th international conference on Machine learning (2008).
 
 ## Restricted Boltzmann Machines
 
