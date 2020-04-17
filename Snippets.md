@@ -1,6 +1,7 @@
 Our code belongs to everyone. Thus, we strive to offer the most possible commented, documented, and exemplified code of all time. In Learnergy, we present code snippets in an attempt to fulfill everyone's needs.
 
 ## Applications
+ * dbn_classification.py Deep Belief Networks training and discriminative fine-tuning;
  * dbn_training.py: Deep Belief Networks training;
  * discriminative_rbm_training.py: Discriminative Restricted Boltzmann Machines training;
  * dropout_rbm_training.py: Dropout Restricted Boltzmann Machines training;
@@ -9,6 +10,7 @@ Our code belongs to everyone. Thus, we strive to offer the most possible comment
  * hybrid_discriminative_rbm_training.py: Hybrid Discriminative Restricted Boltzmann Machines training;
  * loading_pre_trained_model.py: Loads a pre-trained model and use it for reconstructing new data;
  * rbm_training.py: Restricted Boltzmann Machines training;
+ * residual_dbn_training.py: Residual Deep Belief Networks training;
  * sigmoid_rbm_training.py: Sigmoid Restricted Boltzmann Machines training;
  * variance_gaussian_rbm_training.py: Variance Gaussian Restricted Boltzmann Machines training.
 
@@ -27,6 +29,7 @@ Our code belongs to everyone. Thus, we strive to offer the most possible comment
  * create_gaussian_rbm.py: How-to create a GaussianRBM class;
  * create_hybrid_discriminative_rbm.py: How-to create a HybridDiscriminativeRBM class;
  * create_rbm.py: How-to create a RBM class;
+ * create_residual_dbn.py: How-to create a ResidualDBN class;
  * create_sigmoid_rbm.py: How-to create a SigmoidRBM class;
  * create_variance_gaussian_rbm.py: How-to create a VarianceGaussianRBM class.
 
