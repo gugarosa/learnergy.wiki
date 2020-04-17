@@ -22,6 +22,10 @@ K. Cho, A. Ilin, T. Raiko. Improved learning of Gaussian-Bernoulli restricted Bo
 
 H. Larochelle and Y. Bengio. Classification using discriminative restricted Boltzmann machines. Proceedings of the 25th international conference on Machine learning (2008).
 
+## Residual Deep Belief Networks
+
+M. Roder, et al. A Layer-Wise Information Reinforcement Approach to Improve Learning in Deep Belief Networks. International Conference on Artificial Intelligence and Soft Computing (2020).
+
 ## Restricted Boltzmann Machines
 
 G. Hinton. A practical guide to training restricted Boltzmann machines. Neural networks: Tricks of the trade (2012).
