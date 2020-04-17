@@ -10,4 +10,4 @@ Someone has to get its hands in the dirt.
 
 ## Contributors
 
-Models? We will always need more and more. Why don't you come and help us in this task?
+Energy-based models? We will always need more and more. Why don't you come and help us in this task?
