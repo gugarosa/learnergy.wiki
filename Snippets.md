@@ -7,6 +7,7 @@ Our code belongs to everyone. Thus, we strive to offer the most possible comment
  * dropout_rbm_training.py: Dropout Restricted Boltzmann Machines training;
  * e_dropout_rbm_training.py: Energy-based Dropout Restricted Boltzmann Machines training;
  * gaussian_rbm_training.py: Gaussian Restricted Boltzmann Machines training;
+ * gaussian_relu_rbm_training.py: Gaussian ReLU Restricted Boltzmann Machines training;
  * hybrid_discriminative_rbm_training.py: Hybrid Discriminative Restricted Boltzmann Machines training;
  * loading_pre_trained_model.py: Loads a pre-trained model and use it for reconstructing new data;
  * rbm_training.py: Restricted Boltzmann Machines training;
@@ -27,6 +28,7 @@ Our code belongs to everyone. Thus, we strive to offer the most possible comment
  * create_dropout_rbm.py: How-to create a DropoutRBM class;
  * create_e_dropout_rbm.py: How-to create a EDropoutRBM class;
  * create_gaussian_rbm.py: How-to create a GaussianRBM class;
+ * create_gaussian_relu_rbm.py: How-to create a GaussianReluRBM class;
  * create_hybrid_discriminative_rbm.py: How-to create a HybridDiscriminativeRBM class;
  * create_rbm.py: How-to create a RBM class;
  * create_residual_dbn.py: How-to create a ResidualDBN class;
