@@ -18,6 +18,10 @@ M. Roder, G. H. de Rosa, A. L. D. Rossi, J. P. Papa. Energy-based Dropout in Res
 
 K. Cho, A. Ilin, T. Raiko. Improved learning of Gaussian-Bernoulli restricted Boltzmann machines. International conference on artificial neural networks (2011).
 
+## Gaussian ReLU Restricted Boltzmann Machines
+
+G. Hinton. A practical guide to training restricted Boltzmann machines. Neural networks: Tricks of the trade (2012).
+
 ## Hybrid Discriminative Restricted Boltzmann Machines
 
 H. Larochelle and Y. Bengio. Classification using discriminative restricted Boltzmann machines. Proceedings of the 25th international conference on Machine learning (2008).
