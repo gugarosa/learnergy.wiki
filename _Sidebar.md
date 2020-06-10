@@ -10,4 +10,3 @@
 1. [Contributors](https://github.com/gugarosa/learnergy/wiki/Contributors)
 2. [Frequently Asked Questions](https://github.com/gugarosa/learnergy/wiki/Frequently-Asked-Questions)
 3. [Testing](https://github.com/gugarosa/learnergy/wiki/Testing)
-4. [To-Do](https://github.com/gugarosa/learnergy/wiki/To-Do)
