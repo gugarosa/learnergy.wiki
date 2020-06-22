@@ -1,3 +1,7 @@
+## Convolutional Restricted Boltzmann Machines
+
+H. Lee, et al. Convolutional deep belief networks for scalable unsupervised learning of hierarchical representations. Proceedings of the 26th annual international conference on machine learning (2009).
+
 ## Deep Belief Networks
 
 G. Hinton, S. Osindero, Y. Teh. A fast learning algorithm for deep belief nets. Neural computation (2006).
