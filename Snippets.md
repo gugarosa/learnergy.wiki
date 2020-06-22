@@ -1,6 +1,7 @@
 Our code belongs to everyone. Thus, we strive to offer the most possible commented, documented, and exemplified code of all time. In Learnergy, we present code snippets in an attempt to fulfill everyone's needs.
 
 ## Applications
+ * conv_rbm_training.py: Convolutional Restricted Boltzmann Machines training;
  * dbn_classification.py Deep Belief Networks training and discriminative fine-tuning;
  * dbn_training.py: Deep Belief Networks training;
  * discriminative_rbm_training.py: Discriminative Restricted Boltzmann Machines training;
@@ -23,6 +24,7 @@ Our code belongs to everyone. Thus, we strive to offer the most possible comment
  * unitary_scaling.py: Unitary scaling of an array.
 
 ## Models
+ * create_conv_rbm.py: How-to create a ConvRBM class;
  * create_dbn.py: How-to create a DBN class;
  * create_discriminative_rbm.py: How-to create a DiscriminativeRBM class;
  * create_dropout_rbm.py: How-to create a DropoutRBM class;
