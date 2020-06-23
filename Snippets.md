@@ -1,20 +1,26 @@
 Our code belongs to everyone. Thus, we strive to offer the most possible commented, documented, and exemplified code of all time. In Learnergy, we present code snippets in an attempt to fulfill everyone's needs.
 
 ## Applications
+ * loading_pre_trained_model.py: Loads a pre-trained model and use it for reconstructing new data.
+
+### Binary
  * conv_rbm_training.py: Convolutional Restricted Boltzmann Machines training;
- * dbn_classification.py Deep Belief Networks training and discriminative fine-tuning;
- * dbn_training.py: Deep Belief Networks training;
  * discriminative_rbm_training.py: Discriminative Restricted Boltzmann Machines training;
  * dropout_rbm_training.py: Dropout Restricted Boltzmann Machines training;
  * e_dropout_rbm_training.py: Energy-based Dropout Restricted Boltzmann Machines training;
+ * hybrid_discriminative_rbm_training.py: Hybrid Discriminative Restricted Boltzmann Machines training;
+ * rbm_training.py: Restricted Boltzmann Machines training.
+
+### Real
  * gaussian_rbm_training.py: Gaussian Restricted Boltzmann Machines training;
  * gaussian_relu_rbm_training.py: Gaussian ReLU Restricted Boltzmann Machines training;
- * hybrid_discriminative_rbm_training.py: Hybrid Discriminative Restricted Boltzmann Machines training;
- * loading_pre_trained_model.py: Loads a pre-trained model and use it for reconstructing new data;
- * rbm_training.py: Restricted Boltzmann Machines training;
- * residual_dbn_training.py: Residual Deep Belief Networks training;
  * sigmoid_rbm_training.py: Sigmoid Restricted Boltzmann Machines training;
  * variance_gaussian_rbm_training.py: Variance Gaussian Restricted Boltzmann Machines training.
+
+### Stack
+ * dbn_classification.py Deep Belief Networks training and discriminative fine-tuning;
+ * dbn_training.py: Deep Belief Networks training;
+ * residual_dbn_training.py: Residual Deep Belief Networks training.
 
 ## Core
  * create_dataset.py: Dataset class creation;
@@ -24,18 +30,24 @@ Our code belongs to everyone. Thus, we strive to offer the most possible comment
  * unitary_scaling.py: Unitary scaling of an array.
 
 ## Models
+
+### Binary
  * create_conv_rbm.py: How-to create a ConvRBM class;
- * create_dbn.py: How-to create a DBN class;
  * create_discriminative_rbm.py: How-to create a DiscriminativeRBM class;
  * create_dropout_rbm.py: How-to create a DropoutRBM class;
  * create_e_dropout_rbm.py: How-to create a EDropoutRBM class;
+ * create_hybrid_discriminative_rbm.py: How-to create a HybridDiscriminativeRBM class;
+ * create_rbm.py: How-to create a RBM class.
+
+### Real
  * create_gaussian_rbm.py: How-to create a GaussianRBM class;
  * create_gaussian_relu_rbm.py: How-to create a GaussianReluRBM class;
- * create_hybrid_discriminative_rbm.py: How-to create a HybridDiscriminativeRBM class;
- * create_rbm.py: How-to create a RBM class;
- * create_residual_dbn.py: How-to create a ResidualDBN class;
  * create_sigmoid_rbm.py: How-to create a SigmoidRBM class;
  * create_variance_gaussian_rbm.py: How-to create a VarianceGaussianRBM class.
+
+### Stack
+ * create_dbn.py: How-to create a DBN class;
+ * create_residual_dbn.py: How-to create a ResidualDBN class.
 
 ## Visual
  * create_weights_mosaic.py: Creates a weight mosaic from a model's weights;
