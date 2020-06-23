@@ -38,7 +38,7 @@ G. Hinton. A practical guide to training restricted Boltzmann machines. Neural n
 
 G. Hinton. A practical guide to training restricted Boltzmann machines. Neural networks: Tricks of the trade (2012).
 
-## Stack-based (DBNs, DBMs)
+## Stack-based (DBNs)
 
 ### Deep Belief Networks
 
