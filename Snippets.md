@@ -4,14 +4,18 @@ Our code belongs to everyone. Thus, we strive to offer the most possible comment
  * loading_pre_trained_model.py: Loads a pre-trained model and use it for reconstructing new data.
 
 ### Binary
+ * conv_rbm_classification.py: Convolutional Restricted Boltzmann Machines training and discriminative fine-tuning;
  * conv_rbm_training.py: Convolutional Restricted Boltzmann Machines training;
  * discriminative_rbm_training.py: Discriminative Restricted Boltzmann Machines training;
  * dropout_rbm_training.py: Dropout Restricted Boltzmann Machines training;
  * e_dropout_rbm_training.py: Energy-based Dropout Restricted Boltzmann Machines training;
  * hybrid_discriminative_rbm_training.py: Hybrid Discriminative Restricted Boltzmann Machines training;
+ * rbm_classification.py: Restricted Boltzmann Machines training and discriminative fine-tuning;
  * rbm_training.py: Restricted Boltzmann Machines training.
 
 ### Real
+ * gaussian_conv_rbm_classification.py: Gaussian Convolutional Restricted Boltzmann Machines training and discriminative fine-tuning;
+ * gaussian_conv_rbm_training.py: Gaussian Convolutional Restricted Boltzmann Machines training;
  * gaussian_rbm_training.py: Gaussian Restricted Boltzmann Machines training;
  * gaussian_relu_rbm_training.py: Gaussian ReLU Restricted Boltzmann Machines training;
  * sigmoid_rbm_training.py: Sigmoid Restricted Boltzmann Machines training;
@@ -40,6 +44,7 @@ Our code belongs to everyone. Thus, we strive to offer the most possible comment
  * create_rbm.py: How-to create a RBM class.
 
 ### Real
+ * create_gaussian_conv_rbm.py: How-to create a GaussianConvRBM class;
  * create_gaussian_rbm.py: How-to create a GaussianRBM class;
  * create_gaussian_relu_rbm.py: How-to create a GaussianReluRBM class;
  * create_sigmoid_rbm.py: How-to create a SigmoidRBM class;
