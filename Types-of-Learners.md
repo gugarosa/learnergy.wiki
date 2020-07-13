@@ -26,6 +26,10 @@ G. Hinton. A practical guide to training restricted Boltzmann machines. Neural n
 
 ## Real-based (Gaussian-Bernoulli or Gaussian-Gaussian)
 
+### Gaussian Convolutional Restricted Boltzmann Machines
+
+H. Lee, et al. Convolutional deep belief networks for scalable unsupervised learning of hierarchical representations. Proceedings of the 26th annual international conference on machine learning (2009).
+
 ### Gaussian Restricted Boltzmann Machines
 
 K. Cho, A. Ilin, T. Raiko. Improved learning of Gaussian-Bernoulli restricted Boltzmann machines. International conference on artificial neural networks (2011).
