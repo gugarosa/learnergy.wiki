@@ -22,6 +22,7 @@ Our code belongs to everyone. Thus, we strive to offer the most possible comment
  * variance_gaussian_rbm_training.py: Variance Gaussian Restricted Boltzmann Machines training.
 
 ### Stack
+ * conv_dbn_training.py: Convolutional Deep Belief Networks training;
  * dbn_classification.py Deep Belief Networks training and discriminative fine-tuning;
  * dbn_training.py: Deep Belief Networks training;
  * residual_dbn_training.py: Residual Deep Belief Networks training.
@@ -51,6 +52,7 @@ Our code belongs to everyone. Thus, we strive to offer the most possible comment
  * create_variance_gaussian_rbm.py: How-to create a VarianceGaussianRBM class.
 
 ### Stack
+ * create_conv_dbn.py: How-to create a ConvDBN class;
  * create_dbn.py: How-to create a DBN class;
  * create_residual_dbn.py: How-to create a ResidualDBN class.
 
