@@ -4,7 +4,7 @@ Learning with Learnergy is easy as pie. Every code starts with some imports, rig
 import torch
 import torchvision
 
-from learnergy.models.binary import RBM
+from learnergy.models.bernoulli import RBM
 ```
 
 The next step is to load any data, where it should be `torch.utils.data.Dataset`. In this case, we will be loading the standard MNIST dataset from `torchvision` package.
