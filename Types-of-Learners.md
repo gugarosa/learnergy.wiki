@@ -1,4 +1,4 @@
-## Binary-based (Bernoulli-Bernoulli)
+## Bernoulli-based (Bernoulli-Bernoulli)
 
 ### Convolutional Restricted Boltzmann Machines
 
@@ -24,25 +24,7 @@ H. Larochelle and Y. Bengio. Classification using discriminative restricted Bolt
 
 G. Hinton. A practical guide to training restricted Boltzmann machines. Neural networks: Tricks of the trade (2012).
 
-## Real-based (Gaussian-Bernoulli or Gaussian-Gaussian)
-
-### Gaussian Convolutional Restricted Boltzmann Machines
-
-H. Lee, et al. Convolutional deep belief networks for scalable unsupervised learning of hierarchical representations. Proceedings of the 26th annual international conference on machine learning (2009).
-
-### Gaussian Restricted Boltzmann Machines
-
-K. Cho, A. Ilin, T. Raiko. Improved learning of Gaussian-Bernoulli restricted Boltzmann machines. International conference on artificial neural networks (2011).
-
-### Gaussian ReLU Restricted Boltzmann Machines
-
-G. Hinton. A practical guide to training restricted Boltzmann machines. Neural networks: Tricks of the trade (2012).
-
-### Sigmoid Restricted Boltzmann Machines
-
-G. Hinton. A practical guide to training restricted Boltzmann machines. Neural networks: Tricks of the trade (2012).
-
-## Stack-based (DBNs)
+## Deep-based (DBNs and DBMs)
 
 ### Convolutional Deep Belief Networks
 
@@ -55,3 +37,23 @@ G. Hinton, S. Osindero, Y. Teh. A fast learning algorithm for deep belief nets. 
 ### Residual Deep Belief Networks
 
 M. Roder, et al. A Layer-Wise Information Reinforcement Approach to Improve Learning in Deep Belief Networks. International Conference on Artificial Intelligence and Soft Computing (2020).
+
+## Extra-based (Additional Models)
+
+### Sigmoid Restricted Boltzmann Machines
+
+G. Hinton. A practical guide to training restricted Boltzmann machines. Neural networks: Tricks of the trade (2012).
+
+## Gaussian-based (Gaussian-Bernoulli or Gaussian-Gaussian)
+
+### Gaussian Convolutional Restricted Boltzmann Machines
+
+H. Lee, et al. Convolutional deep belief networks for scalable unsupervised learning of hierarchical representations. Proceedings of the 26th annual international conference on machine learning (2009).
+
+### Gaussian Restricted Boltzmann Machines
+
+K. Cho, A. Ilin, T. Raiko. Improved learning of Gaussian-Bernoulli restricted Boltzmann machines. International conference on artificial neural networks (2011).
+
+### Gaussian ReLU Restricted Boltzmann Machines
+
+G. Hinton. A practical guide to training restricted Boltzmann machines. Neural networks: Tricks of the trade (2012).
