@@ -7,6 +7,7 @@ Our code belongs to everyone. Thus, we strive to offer the most possible comment
  * conv_rbm_classification.py: Convolutional Restricted Boltzmann Machines training and discriminative fine-tuning;
  * conv_rbm_training.py: Convolutional Restricted Boltzmann Machines training;
  * discriminative_rbm_training.py: Discriminative Restricted Boltzmann Machines training;
+ * dropconnect_rbm_training.py: DropConnect Restricted Boltzmann Machines training;
  * dropout_rbm_training.py: Dropout Restricted Boltzmann Machines training;
  * e_dropout_rbm_training.py: Energy-based Dropout Restricted Boltzmann Machines training;
  * hybrid_discriminative_rbm_training.py: Hybrid Discriminative Restricted Boltzmann Machines training;
@@ -34,6 +35,7 @@ Our code belongs to everyone. Thus, we strive to offer the most possible comment
  * create_model.py: Model class creation.
 
 ## Math
+ * calculate_ssim.py: Calculates the structural similarity of reconstructed images;
  * unitary_scaling.py: Unitary scaling of an array.
 
 ## Models
@@ -41,6 +43,7 @@ Our code belongs to everyone. Thus, we strive to offer the most possible comment
 ### Bernoulli
  * create_conv_rbm.py: How-to create a ConvRBM class;
  * create_discriminative_rbm.py: How-to create a DiscriminativeRBM class;
+ * create_dropconnect_rbm.py: How-to create a DropConnectRBM class;
  * create_dropout_rbm.py: How-to create a DropoutRBM class;
  * create_e_dropout_rbm.py: How-to create a EDropoutRBM class;
  * create_hybrid_discriminative_rbm.py: How-to create a HybridDiscriminativeRBM class;
@@ -62,5 +65,5 @@ Our code belongs to everyone. Thus, we strive to offer the most possible comment
 
 ## Visual
  * create_weights_mosaic.py: Creates a weight mosaic from a model's weights;
- * plot_metrics.py: Plots the training metrics into pre-formatted graphics;
+ * plot_metrics_convergence.py: Plots the training metrics convergence into pre-formatted graphics;
  * show_reconstructed_sample.py: Fits a model, reconstruct a new sample and shows the reconstructed sample.
