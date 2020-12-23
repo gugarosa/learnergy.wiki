@@ -12,6 +12,10 @@ H. Larochelle and Y. Bengio. Classification using discriminative restricted Bolt
 
 N. Srivastava, et al. Dropout: a simple way to prevent neural networks from overfitting. The journal of machine learning research (2014).
 
+### Dropconnect Restricted Boltzmann Machines
+
+N. Srivastava, et al. Dropout: a simple way to prevent neural networks from overfitting. The journal of machine learning research (2014).
+
 ### Energy-based Dropout Restricted Boltzmann Machines
 
 M. Roder, G. H. de Rosa, A. L. D. Rossi, J. P. Papa. Energy-based Dropout in Restricted Boltzmann Machines: Why Do Not Go Random. Publication pending (2020).
