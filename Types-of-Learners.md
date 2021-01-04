@@ -18,7 +18,7 @@ N. Srivastava, et al. Dropout: a simple way to prevent neural networks from over
 
 ### Energy-based Dropout Restricted Boltzmann Machines
 
-M. Roder, G. H. de Rosa, A. L. D. Rossi, J. P. Papa. Energy-based Dropout in Restricted Boltzmann Machines: Why Do Not Go Random. Publication pending (2020).
+M. Roder, G. H. de Rosa, A. L. D. Rossi, J. P. Papa. Energy-based Dropout in Restricted Boltzmann Machines: Why Do Not Go Random. IEEE Transactions on Emerging Topics in Computational Intelligence (2020).
 
 ### Hybrid Discriminative Restricted Boltzmann Machines
 
