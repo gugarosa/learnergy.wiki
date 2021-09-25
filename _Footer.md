@@ -1,1 +1,1 @@
-[`learnergy`](https://github.com/gugarosa/learnergy)© Copyright 2021 – Licensed by [GPL-3.0](https://github.com/gugarosa/learnergy/blob/master/LICENSE)
+[`learnergy`](https://github.com/gugarosa/learnergy)© Copyright 2021 – Licensed by [Apache 2.0](https://github.com/gugarosa/learnergy/blob/master/LICENSE)
